@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru" data-theme-family="wolframium" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ECEEEF"><meta name="description" content="Порядок обработки данных в Password-Gen.">
+  <title>Конфиденциальность — Password-Gen</title>
+  <link rel="manifest" id="app-manifest" href="./theme-wolframium-light.webmanifest"><link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/theme.css"><link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#doc-main">Перейти к содержимому</a>
+  <main class="doc-shell" id="doc-main">
+    <header class="doc-topline"><a href="./index.html">Password-Gen</a><nav class="doc-nav" aria-label="Разделы"><a href="./about.html">О проекте</a><a href="./sources.html">Источники</a><a href="./index.html">К генератору</a></nav></header>
+    <article class="doc-content">
+      <p class="eyebrow">PASSWORD-GEN W / PRIVACY</p>
+      <h1>Конфиденциальность</h1>
+      <p class="doc-lead">Генерация выполняется локально в браузере. Приложение не отправляет введённые значения и созданные пароли на собственный сервер.</p>
+      <h2>Какие данные обрабатываются</h2>
+      <ul>
+        <li>Настройки интерфейса и генерации могут сохраняться в локальном хранилище браузера, чтобы восстановить их при следующем посещении.</li>
+        <li>Сгенерированные пароли хранятся в оперативной памяти страницы в течение текущего сеанса.</li>
+        <li>Постоянное сохранение истории выключено по умолчанию. При включении пользовательского переключателя история записывается в <code>localStorage</code> в открытом виде.</li>
+        <li>При копировании пароль передаётся в буфер обмена операционной системы средствами браузера.</li>
+      </ul>
+      <h2>Передача данных</h2>
+      <p>Значения полей и готовые пароли не включаются в сетевые запросы приложения. При первом открытии браузер загружает статические файлы сайта с узла размещения. После установки кэша Service Worker эти ресурсы доступны автономно.</p>
+      <h2>Ответственность пользователя</h2>
+      <p>Не включайте постоянную историю на общедоступном или совместно используемом устройстве. Очистите историю перед передачей устройства другому лицу. Доступ к профилю браузера, расширениям, буферу обмена и резервным копиям устройства находится вне контроля приложения.</p>
+      <h2>Удаление данных</h2>
+      <p>Историю можно очистить в интерфейсе генератора. Настройки и ранее включённая история также могут быть удалены через настройки данных сайта в браузере. Удаление кэша сайта приведёт к необходимости повторно загрузить ресурсы приложения.</p>
+      <div class="doc-meta"><span>Версия документа: 0.3.0</span><span>Обработка: на устройстве пользователя</span></div>
+    </article>
+  </main>
+  <script type="module" src="./assets/js/info.js"></script>
+</body>
+</html>

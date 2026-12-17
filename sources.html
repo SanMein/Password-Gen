@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru" data-theme-family="wolframium" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ECEEEF"><meta name="description" content="Технические основы и данные Password-Gen.">
+  <title>Источники — Password-Gen</title>
+  <link rel="manifest" id="app-manifest" href="./theme-wolframium-light.webmanifest"><link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/theme.css"><link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#doc-main">Перейти к содержимому</a>
+  <main class="doc-shell" id="doc-main">
+    <header class="doc-topline"><a href="./index.html">Password-Gen</a><nav class="doc-nav" aria-label="Разделы"><a href="./about.html">О проекте</a><a href="./privacy.html">Конфиденциальность</a><a href="./index.html">К генератору</a></nav></header>
+    <article class="doc-content">
+      <p class="eyebrow">Password-Gen / Данные и справочники</p>
+      <h1>Источники и данные</h1>
+      <p class="doc-lead">Генерация паролей не использует внешние API, серверные словари или сторонние библиотеки. В проект включены локальные словари и нативные интерфейсы браузера.</p>
+      <h2>Криптографические случайные числа</h2>
+      <p>Основной источник случайных значений — метод <code>Crypto.getRandomValues()</code> из Web Crypto API. Метод используется для выбора символов, перестановки элементов и формирования цифровых последовательностей.</p>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Crypto/getRandomValues" rel="noreferrer">MDN: Crypto.getRandomValues()</a> — описание метода и его использования в браузере.</li>
+        <li><a href="https://www.w3.org/TR/WebCryptoAPI/" rel="noreferrer">W3C: Web Cryptography API</a> — спецификация браузерного криптографического интерфейса.</li>
+      </ul>
+      <h2>Словари парольных фраз</h2>
+      <p>В проект включены два локальных списка слов: русский и английский. Они находятся в <code>assets/data/wordlists.js</code> и не загружаются из сети. Слова выбираются средствами криптографического генератора браузера.</p>
+      <p>Размер словаря учитывается при оценке энтропии. Изменение состава словаря изменит и расчётную оценку. Словари предназначены для генерации фраз, а не для лингвистического или орфографического анализа.</p>
+      <h2>Внешние зависимости</h2>
+      <p>Сторонние JavaScript-библиотеки, CSS-фреймворки, аналитика, сетевые шрифты и внешние сервисы в рабочем приложении не используются. Ссылки выше ведут на справочную документацию и не требуются для работы генератора.</p>
+      <div class="doc-meta"><span>Файл словарей: assets/data/wordlists.js</span><span>Случайные числа: Web Crypto API</span></div>
+    </article>
+  </main>
+  <script type="module" src="./assets/js/info.js"></script>
+</body>
+</html>

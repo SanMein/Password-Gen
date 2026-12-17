@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Password-Gen W">
+  <rect x="12" y="12" width="488" height="488" rx="42" fill="#ECEEEF" stroke="#CFD4DA" stroke-width="12"/>
+  <path d="M94 132 163 380 256 216 349 380 418 132" fill="none" stroke="#C85A17" stroke-linecap="square" stroke-linejoin="miter" stroke-width="46"/>
+  <path d="M62 430H450" stroke="#181B20" stroke-width="12"/>
+  <circle cx="450" cy="430" r="10" fill="#C85A17"/>
+</svg>
