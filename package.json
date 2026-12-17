@@ -1,0 +1,12 @@
+{
+  "name": "password-gen",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Локальный генератор паролей на базе Wolframium UI",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/check-project.mjs && node --check assets/js/app.js && node --check assets/js/theme.js && node --check service-worker.js",
+    "visual-qa": "node scripts/visual-qa.mjs"
+  }
+}

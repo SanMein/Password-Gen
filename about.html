@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru" data-theme-family="wolframium" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ECEEEF"><meta name="description" content="Описание Password-Gen и его функций.">
+  <title>О проекте — Password-Gen</title>
+  <link rel="manifest" id="app-manifest" href="./theme-wolframium-light.webmanifest"><link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/theme.css"><link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#doc-main">Перейти к содержимому</a>
+  <main class="doc-shell" id="doc-main">
+    <header class="doc-topline">
+      <a href="./index.html">Password-Gen</a>
+      <nav class="doc-nav" aria-label="Разделы"><a href="./sources.html">Источники</a><a href="./privacy.html">Конфиденциальность</a><a href="./index.html">К генератору</a></nav>
+    </header>
+    <article class="doc-content">
+      <p class="eyebrow">Password-Gen / Документация</p>
+      <h1>О проекте</h1>
+      <p class="doc-lead">Password-Gen — браузерный инструмент для создания случайных паролей, цифровых кодов и парольных фраз. Приложение не требует учётной записи и не использует сервер для генерации.</p>
+      <h2>Возможности</h2>
+      <ul>
+        <li><strong>Структурный пароль.</strong> Случайная часть дополняется необязательными метками и номером версии. Метки предсказуемы и не учитываются при оценке энтропии.</li>
+        <li><strong>Случайный пароль.</strong> Пользователь задаёт длину и набор символов, исключения, обязательное наличие выбранных типов и запрет повторов.</li>
+        <li><strong>Парольная фраза.</strong> Слова выбираются из встроенного локального словаря на русском или английском языке.</li>
+        <li><strong>PIN-код.</strong> Создаётся цифровая последовательность с возможностью запретить повторение цифр.</li>
+        <li><strong>Генерация по шаблону.</strong> Заданные обозначения заменяются случайными символами, остальные знаки сохраняются.</li>
+      </ul>
+      <h2>Генерация случайных значений</h2>
+      <p>Для получения случайных чисел приложение использует криптографический интерфейс браузера <code>crypto.getRandomValues()</code>. Если он недоступен, генерация отключается. Обычный генератор псевдослучайных чисел JavaScript в качестве резервного источника не применяется.</p>
+      <h2>Оценка стойкости</h2>
+      <p>Энтропия рассчитывается по пространству возможных комбинаций с учётом длины и размера набора. Для парольных фраз учитывается размер встроенного словаря. В структурном режиме в расчёт входит только случайная часть. Показанное время перебора — математическая модель, а не гарантия фактической стойкости.</p>
+      <h2>Автономная работа</h2>
+      <p>После первого открытия через HTTPS или localhost приложение кэширует локальные ресурсы и может работать без подключения к сети. Для полноценной установки как PWA требуется поддержка Service Worker со стороны браузера.</p>
+      <h2>Ограничения</h2>
+      <p>Password-Gen не является менеджером паролей: он не хранит учётные записи, не синхронизирует данные и не проверяет пароль на утечки. Готовый пароль следует сохранить в предназначенном для этого защищённом хранилище.</p>
+      <div class="doc-meta"><span>Редакция: 2.0</span><span>Интерфейс: русский</span><span>Логика: клиентская</span></div>
+    </article>
+  </main>
+  <script type="module" src="./assets/js/info.js"></script>
+</body>
+</html>
